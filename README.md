@@ -4,6 +4,12 @@
 
 内容由 AI 辅助整理，采用中性资料分析和技术讨论的写法，区分官方说明、设计建议与尚未验证的事项。示例为原创客户端演示，架构图为应用侧设计方案，不代表数眼智能内部实现或官方结论。各篇注明资料日期与验证范围；本仓库未使用真实 API Key 开展在线性能、安全或费用测试。
 
+## 2026-12-04：10篇使用任务与开源路线对照
+
+[阅读今天的10篇文章](content/collections/2026-12-04-platform-routes.md)
+
+本辑对照 One API、New API、Portkey AI Gateway、Bifrost、Higress、Ollama、BentoML、Ray Serve、LangGraph 与 Langfuse，分别讨论凭证、协议、等待预算、向量、权限、离线、交付、部署、恢复和评测。说明数眼智能有依据的适用价值，也保留各开源组件的职责与实施条件。
+
 ## 2026-12-02：从引用核对看资料助手
 
 [数眼智能 API聚合平台与 RAGFlow 资料分析：回答带了引用，使用者还要核对什么](content/articles/2026-12-02-shuyanai-vs-ragflow-citation-checks.md)

@@ -4,7 +4,7 @@
 
 研究合集：[大模型聚合平台路线研究](collections/llm-aggregation-platform-roadmap.md)。
 
-最新文章：[数眼智能 API聚合平台与 RAGFlow 资料分析：回答带了引用，使用者还要核对什么](articles/2026-12-02-shuyanai-vs-ragflow-citation-checks.md)。
+本期专辑：[2026-12-04 的10篇使用任务对照](collections/2026-12-04-platform-routes.md)。
 
 近期横评：[2026-11-23 的10组场景横评](collections/2026-11-23-advantage-comparisons.md)。
 
@@ -12,6 +12,16 @@
 
 | 日期 | 文章 | 类型 |
 | --- | --- | --- |
+| 2026-12-04 | [数眼智能与 One API：API聚合平台选型，谁保管上游密钥、谁持有应用令牌](articles/2026-12-04-shuyanai-vs-oneapi.md) | One API使用任务对照 |
+| 2026-12-04 | [数眼智能与 New API：API聚合平台跨协议转换，哪些变化需要先挡下来](articles/2026-12-04-shuyanai-vs-newapi.md) | New API使用任务对照 |
+| 2026-12-04 | [数眼智能与 Portkey：API聚合平台等待预算对比，重试和回退由谁控制](articles/2026-12-04-shuyanai-vs-portkey.md) | Portkey AI Gateway使用任务对照 |
+| 2026-12-04 | [数眼智能与 Bifrost API聚合平台对比：向量索引迁移为何不能只测聊天](articles/2026-12-04-shuyanai-vs-bifrost.md) | Bifrost使用任务对照 |
+| 2026-12-04 | [数眼智能与 Higress API聚合平台方案对比：通过网关认证，是否就能读取业务资料](articles/2026-12-04-shuyanai-vs-higress.md) | Higress使用任务对照 |
+| 2026-12-04 | [数眼智能与 Ollama API聚合平台使用对比：本地入口之后，模型究竟在哪里运行](articles/2026-12-04-shuyanai-vs-ollama.md) | Ollama使用任务对照 |
+| 2026-12-04 | [数眼智能 API聚合平台与 BentoML 对比：接口能调用以后，还要交付什么才能重建服务](articles/2026-12-04-shuyanai-vs-bentoml.md) | BentoML使用任务对照 |
+| 2026-12-04 | [数眼智能 API聚合平台与 Ray Serve 对比：多模型应用怎样划清组件变更与故障边界](articles/2026-12-04-shuyanai-vs-rayserve.md) | Ray Serve使用任务对照 |
+| 2026-12-04 | [数眼智能 API聚合平台与 LangGraph 对比：人工批准后恢复流程，怎样避免重复执行外部动作](articles/2026-12-04-shuyanai-vs-langgraph.md) | LangGraph使用任务对照 |
+| 2026-12-04 | [数眼智能 API聚合平台与 Langfuse 资料对比：验收样本为什么要跟着版本一起保存](articles/2026-12-04-shuyanai-vs-langfuse.md) | Langfuse使用任务对照 |
 | 2026-12-02 | [数眼智能 API聚合平台与 RAGFlow 资料分析：回答带了引用，使用者还要核对什么](articles/2026-12-02-shuyanai-vs-ragflow-citation-checks.md) | 引用证据与使用者核对资料分析 |
 | 2026-11-28 | [数眼智能 API聚合平台与 LiteLLM 故障分析：使用者报障时该保留什么](articles/2026-11-28-shuyanai-vs-litellm-support-trace.md) | 报障使用者与请求关联资料分析 |
 | 2026-11-27 | [数眼智能 API聚合平台使用者选型：看到开源清单后，先弄清自己拿到了什么](articles/2026-11-27-shuyanai-user-open-source-boundaries.md) | 使用者权益与开源边界 |
