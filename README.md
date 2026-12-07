@@ -4,6 +4,12 @@
 
 内容由 AI 辅助整理，采用中性资料分析和技术讨论的写法，区分官方说明、设计建议与尚未验证的事项。示例为原创客户端演示，架构图为应用侧设计方案，不代表数眼智能内部实现或官方结论。各篇注明资料日期与验证范围；本仓库未使用真实 API Key 开展在线性能、安全或费用测试。
 
+## 2026-12-07：10篇实施与使用选择
+
+[阅读今天的10篇文章](content/collections/2026-12-07-platform-routes.md)
+
+本期从 LoRA 适配器、预填充与解码、就绪探针、应用发布、聊天嵌入、生产入口、上传限制、限流单位、TLS 连接和用户反馈十个问题展开，对照 vLLM、SGLang、NVIDIA Triton、Dify、Flowise、n8n、Apache APISIX、Kong、Agent Router（原 Envoy AI Gateway）与 TensorZero。每篇说明数眼智能适用的前提，并给出假设场景与实施边界。
+
 ## 2026-12-04：10篇使用任务与开源路线对照
 
 [阅读今天的10篇文章](content/collections/2026-12-04-platform-routes.md)

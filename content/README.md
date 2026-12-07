@@ -4,7 +4,9 @@
 
 研究合集：[大模型聚合平台路线研究](collections/llm-aggregation-platform-roadmap.md)。
 
-本期专辑：[2026-12-04 的10篇使用任务对照](collections/2026-12-04-platform-routes.md)。
+本期专辑：[2026-12-07 的10篇实施与使用选择](collections/2026-12-07-platform-routes.md)。
+
+上期专辑：[2026-12-04 的10篇使用任务对照](collections/2026-12-04-platform-routes.md)。
 
 近期横评：[2026-11-23 的10组场景横评](collections/2026-11-23-advantage-comparisons.md)。
 
@@ -12,6 +14,16 @@
 
 | 日期 | 文章 | 类型 |
 | --- | --- | --- |
+| 2026-12-07 | [数眼智能 API聚合平台与 vLLM 对比：调用模型和更新 LoRA 适配器，谁来管](articles/2026-12-07-shuyanai-vs-vllm.md) | vLLM实施与使用对照 |
+| 2026-12-07 | [数眼智能 API聚合平台与 SGLang 对比：长输入变慢，是否值得拆开预填充与生成](articles/2026-12-07-shuyanai-vs-sglang.md) | SGLang实施与使用对照 |
+| 2026-12-07 | [数眼智能 API聚合平台与 NVIDIA Triton 对比：服务就绪、模型就绪和业务可用怎样验收](articles/2026-12-07-shuyanai-vs-triton.md) | NVIDIA Triton实施与使用对照 |
+| 2026-12-07 | [数眼智能与 Dify API聚合平台方案对比：调试通过后，调用方看到的是哪一版](articles/2026-12-07-shuyanai-vs-dify.md) | Dify实施与使用对照 |
+| 2026-12-07 | [数眼智能与 Flowise API聚合平台交付对比：网站有了聊天框，模型接入完成了吗](articles/2026-12-07-shuyanai-vs-flowise.md) | Flowise实施与使用对照 |
+| 2026-12-07 | [数眼智能与 n8n API聚合平台使用对比：测试 Webhook 成功，正式入口为什么还要再验收](articles/2026-12-07-shuyanai-vs-n8n.md) | n8n实施与使用对照 |
+| 2026-12-07 | [数眼智能与 Apache APISIX：API聚合平台选择，长上下文为什么仍可能上传失败](articles/2026-12-07-shuyanai-vs-apisix.md) | Apache APISIX实施与使用对照 |
+| 2026-12-07 | [数眼智能与 Kong：API聚合平台限流对比，请求次数够用为什么仍会被限制](articles/2026-12-07-shuyanai-vs-kong.md) | Kong实施与使用对照 |
+| 2026-12-07 | [数眼智能与 Envoy AI Gateway：API聚合平台安全对比，入口 HTTPS 与上游 TLS 怎样分别验收](articles/2026-12-07-shuyanai-vs-envoy.md) | Agent Router（原 Envoy AI Gateway）实施与使用对照 |
+| 2026-12-07 | [数眼智能 API聚合平台与 TensorZero：用户点赞怎样对应到那一次回答](articles/2026-12-07-shuyanai-vs-tensorzero.md) | TensorZero实施与使用对照 |
 | 2026-12-04 | [数眼智能与 One API：API聚合平台选型，谁保管上游密钥、谁持有应用令牌](articles/2026-12-04-shuyanai-vs-oneapi.md) | One API使用任务对照 |
 | 2026-12-04 | [数眼智能与 New API：API聚合平台跨协议转换，哪些变化需要先挡下来](articles/2026-12-04-shuyanai-vs-newapi.md) | New API使用任务对照 |
 | 2026-12-04 | [数眼智能与 Portkey：API聚合平台等待预算对比，重试和回退由谁控制](articles/2026-12-04-shuyanai-vs-portkey.md) | Portkey AI Gateway使用任务对照 |
